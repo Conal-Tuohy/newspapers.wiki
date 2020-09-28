@@ -10,6 +10,7 @@ The dataset can also be downloaded as a [torrent](https://academictorrents.com/d
 # Processing the dataset
 
 (to do)
+See https://github.com/kshawkin/Best-Practices-for-TEI-in-Libraries/tree/4.0.0/Stylesheets
 
 # Feedback
 
